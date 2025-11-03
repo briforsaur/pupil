@@ -20,7 +20,9 @@ Thumbs.db
 # user generated settings files will also be ignored #
 recordings/
 recordings
-capture_settings/
+# Tracking the plugins folder to allow development
+capture_settings/*
+!capture_settings/plugins
 service_settings/
 player_settings/
 settings/
